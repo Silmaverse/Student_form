@@ -1,0 +1,254 @@
+/* common css */
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+ul,li{
+    list-style:none;
+}
+input{
+    border:none;
+    outline:none;
+}
+body{
+    background-color:#91C8E4;
+    display:flex;
+    justify-content:center;
+    
+}
+.err{
+     font-family: "Libertinus Serif", serif;
+     font-size: 20px;
+     font-weight:400;
+     color:#222831;
+     margin:10px 0px;
+     color:red;
+}
+/* common css end */
+.main{
+    width:600px;
+    padding:10px;
+    border-radius:10px;
+    background-color:#ffff;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.heading {
+   display:flex;
+   justify-content:center;
+}
+.heading h1{
+     font-family: "Libertinus Serif", serif;
+     font-size: 25px;
+     font-weight:600;
+     color:#222831;
+}
+.formbox{
+    width:500px;
+    background-color: #DDF6D2;
+    border-radius: 10px;
+    padding: 7px;
+    margin-top:10px;
+}
+.formbox .heading2 {
+    display: flex;
+    justify-content: center;
+   
+
+}
+.formbox .heading2 h2{
+     font-family: "Libertinus Serif", serif;
+     font-size: 20px;
+     font-weight:400;
+     color:#222831;
+}
+.studentfrom{
+    padding: 12px;
+    
+}
+#studata{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.firstrow{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.studentfrom #studata .firstrow .name{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.studentfrom #studata .firstrow .name label{
+     font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 18px;
+     font-weight:400;
+     color:#222831;
+}
+.studentfrom #studata .firstrow .name input{
+    width:200px;
+    height: 25px;
+    padding: 18px 10px;
+    border-radius:7px;
+}
+.studentfrom #studata .firstrow  .name input::placeholder{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 15px;
+     
+}
+.studentfrom #studata .firstrow .roll{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+} 
+.studentfrom #studata .firstrow .roll label{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 18px;
+     font-weight:400;
+     color:#222831;
+}
+.studentfrom #studata .firstrow .roll input{
+    width:200px;
+    height: 25px;
+    padding: 18px 10px;
+    border-radius:7px;
+}
+.studentfrom #studata .firstrow  .roll input::placeholder{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 15px;
+     
+}
+
+.secondrow{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.studentfrom #studata .secondrow .ID{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+} 
+.studentfrom #studata .secondrow .ID label{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 18px;
+     font-weight:400;
+     color:#222831;
+}
+.studentfrom #studata .secondrow .ID input{
+    width:200px;
+    height: 25px;
+    padding: 18px 10px;
+    border-radius:7px;
+}
+.studentfrom #studata .secondrow  .ID input::placeholder{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 15px;
+     
+}
+
+.studentfrom #studata .secondrow .Class{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+} 
+.studentfrom #studata .secondrow .Class label{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 18px;
+     font-weight:400;
+     color:#222831;
+}
+.studentfrom #studata .secondrow .Class input{
+    width:200px;
+    height: 25px;
+    padding: 18px 10px;
+    border-radius:7px;
+}
+.studentfrom #studata .secondrow  .Class input::placeholder{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 15px;
+     
+}
+.thirdrow{
+    display: flex;
+    align-items: center;
+}
+.studentfrom #studata .thirdrow .Age{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+} 
+.studentfrom #studata .thirdrow .Age label{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 18px;
+     font-weight:400;
+     color:#222831;
+}
+.studentfrom #studata .thirdrow .Age input{
+    width:200px;
+    height: 25px;
+    padding: 18px 10px;
+    border-radius:7px;
+}
+.studentfrom #studata .thirdrow  .Age input::placeholder{
+    font-family: "Bricolage Grotesque", sans-serif;
+     font-size: 15px;
+     
+}
+.studentfrom #studata .btn{
+     padding: 10px 20px;
+     font-family: "Karla", sans-serif;
+     font-size: 18px;
+     font-weight:400;
+     color:#222831;
+     border: none;
+     border-radius: 7px;
+     background-color: #8F87F1;
+     color: #FBFBFB;
+}
+.main .stulist{
+    width:500px;
+    background-color: #DDF6D2;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top:10px;
+}
+.main .stulist .heading{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:8px;
+}
+.main .stulist h2{
+     font-family: "Libertinus Serif", serif;
+     font-size: 20px;
+     font-weight:400;
+     color:#222831;
+}
+.main .stulist h3{
+     font-family: "Libertinus Serif", serif;
+     font-size: 16px;
+     font-weight:400;
+     color:#222831;
+}
+.stulist .stucard{
+     width:220px;
+     border-radius: 10px;
+     padding: 15px;
+     background-color: #D9DFC6;
+     margin-top:10px ;
+}
+.stulist .stucard .stuinfo li{
+    font-size: 16px;
+    font-weight: 500px;
+    font-family: "Share Tech", sans-serif;
+    
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student_Form</title>
+    <!-- fontawsome css -->
+     <link rel="stylesheet" href="css/all.min.css">
+    <!-- custom css style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="heading">
+
+            <h1>STUDENT INFO MANAGEMENT</h1>
+        </div>
+        <div class="formbox">
+             <div class="heading2">
+                <h2>Add New Student Info</h2>
+             </div>
+             <div class="studentfrom">
+                <div id="studata">
+                    <div class="firstrow">
+
+                        <div class="name">
+                            <label for="Sname">Student name:</label>
+                            <input type="text" id="Sname" name="Sname" placeholder="Type your name...">
+                        </div>
+                        <div class="roll">
+                            <label for="roll">Roll:</label>
+                            <input type="number" id="roll" name="roll" >
+                        </div>
+                    </div>
+                    <div class="secondrow">
+                        <div class="ID">
+                            <label for="id">ID:</label>
+                            <input type="number" id="id" name="id">
+                        </div>
+                        <div class="Class">
+                            <label for="cls">Class:</label>
+                            <input type="number" id="cls" name="cls">
+                        </div>
+                    </div>
+
+                    <div class="thirdrow">
+                        <div class="Age">
+                            <label for="age">Age:</label>
+                            <input type="number" id="age" name="age">
+                        </div>
+                   
+                    </div>
+                    <p class="err"></p>
+                    <button class="btn"  >Add Student</button>
+
+                </div>
+             </div>
+        </div>
+        <div class="stulist">
+            <div class="heading">
+
+                <h2>Number of Students</h2>
+                <h3 class="empty">No Students found</h3>
+            </div>
+            <div class="allcard">
+
+                <!-- <div class="stucard">
+                    <ul class="stuinfo">
+                        <li>Name : silma suba</li>
+                        <li>Roll : 124</li>
+                        <li>ID : 345</li>
+                        <li>Class : 7</li>
+                        <li>Age : 25</li>
+                    </ul>
+                </div> -->
+            </div>
+        </div>
+    </div>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
